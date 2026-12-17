@@ -1,0 +1,1 @@
+Because "works on my machine" is short for "works on the one machine holding my secret .env, three mystery global installs, and six months of tweaks I never wrote down — shipping it means shipping me."
